@@ -1,0 +1,20 @@
+{
+  "name": "poi",
+  "package": "poi",
+  "version": "1.0.0",
+  "title": "مكتبة poi للغة APL",
+  "description": "مكتبة poi للغة APL. كلمات عربية للغة APL تلف حزمة poi.",
+  "entry": "poi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "poi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "poi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-poi"
+}
